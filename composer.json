@@ -1,0 +1,10 @@
+{
+  "name": "nival/travel-tours",
+  "description": "Nival Travel & Tours booking website",
+  "license": "proprietary",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "phpmailer/phpmailer": "^6.10"
+  }
+}
