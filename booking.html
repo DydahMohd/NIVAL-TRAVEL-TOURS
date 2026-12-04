@@ -68,7 +68,7 @@
     <div class="footer-links"><h2>Explore</h2><a href="about.html">Our Story</a><a href="services.html">Services</a><a href="destinations.html">Destinations</a><a href="packages.html">Packages</a></div>
     <div class="footer-links"><h2>Plan with us</h2><a href="contact.html">Contact</a><a href="booking.html">Book Now</a><a href="tel:+255754070088">Call 0754070088</a><a href="mailto:vinlettanzania@gmail.com">Email Nival</a></div>
   </div><div class="wrap footer-bottom"><span>© <span class="current-year"></span> Nival Travel &amp; Tours.</span><span>All rights reserved.</span></div></footer>
-  <a class="whatsapp-float" href="https://wa.me/255754070088?text=Hello%20Nival%20Travel%20%26%20Tours%2C%20I%27d%20like%20help%20planning%20a%20trip." target="_blank" rel="noopener noreferrer" aria-label="Chat with Nival on WhatsApp"><img class="whatsapp-icon" src="whatsapp.svg" alt="" aria-hidden="true" /><span>Chat with us</span></a>
+  <a class="whatsapp-float" href="https://api.whatsapp.com/send?phone=255754070088?text=Hello%20Nival%20Travel%20%26%20Tours%2C%20I%27d%20like%20help%20planning%20a%20trip." target="_blank" rel="noopener noreferrer" aria-label="Chat with Nival on WhatsApp"><img class="whatsapp-icon" src="whatsapp.svg" alt="" aria-hidden="true" /><span>Chat with us</span></a>
   <script src="site.js" defer></script>
   <script>
     const bookingForm = document.getElementById('booking-form');
@@ -101,7 +101,7 @@
         'Preferred end date: ' + (data.get('end_date') || 'Flexible'),
         'Additional details: ' + (data.get('message') || 'Not specified')
       ];
-      const whatsappUrl = 'https://wa.me/255754070088?text=' + encodeURIComponent(lines.join('\n'));
+      const whatsappUrl = 'https://api.whatsapp.com/send?phone=255754070088?text=' + encodeURIComponent(lines.join('\n'));
       bookingStatus.textContent = 'Opening WhatsApp. Review your message there and press Send to submit your enquiry.';
       window.location.href = whatsappUrl;
     });
